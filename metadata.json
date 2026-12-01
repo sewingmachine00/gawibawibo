@@ -1,0 +1,6 @@
+{
+  "name": "가위바위보 광장 배틀 (RPS Arena)",
+  "description": "실시간 2D 광장에서 펼쳐지는 학급 서바이벌 가위바위보 점수 쟁탈전 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
